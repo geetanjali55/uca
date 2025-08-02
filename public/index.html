@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- if we want javascript to execute first without using ? with. we can use defer in script  -->
+     <!-- if nothing is there it will be blocking  -->
+     <script src="index.js" defer></script>
+      <!-- defer downloads keke rkh lega jast mein execute krega  jb tk parsing 
+       complete nhi hogi tb tk execute ni hoga  as we donot know when to execute it means the time -->
+       <!-- async dono parallel mei chaluega -->
+        <!-- If we want JavaScript to run after HTML is parsed, use defer -->
+<!-- <script src="index.js" defer></script> -->
+
+<!-- If nothing is there (no defer/async), script blocks parsing -->
+<!-- Defer: downloads in parallel, executes after parsing is complete -->
+<!-- Async: downloads and executes in parallel, but executes immediately after download -->
+<!-- So async doesn't wait for parsing, and parsing doesn't wait for async -->
+
+
+<!-- use of semantic(by the name you know what to ) tag will increase our rank as our browser get to know understanding easily -->
+
+</head>
+<body>
+    <head>Welcome to Ecommerce Website</head>
+    <div id="tag1">List of Products</div>
+   <div id="data">
+    
+   </div>
+</body>
+</html>
+<!-- hm hmesha tags bnate hai and jb vo render hote hain dom mein jo dikh rha hai then it becomes elements  -->
